@@ -1,30 +1,97 @@
-# 🛠️ Dev Workflow Pack — Claude Code 开发者工作流套装
+# 🛠️ Dev Workflow Pack — Claude Code Developer Workflow Suite
 
-> 8 个精选 Skill，覆盖从想法到交付的完整开发流程。一键安装，即可在 Claude Code 中获得结构化的开发方法论。
+> **8 curated Skills covering the complete development lifecycle — from idea to delivery.**
+> One install gives you structured development methodology inside Claude Code.
+>
+> 8 个精选 Skill，覆盖从想法到交付的完整开发流程。一键安装，在 Claude Code 中获得结构化的开发方法论。
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Skills](https://img.shields.io/badge/Skills-8-blue)](skills/)
+[![Claude Code](https://img.shields.io/badge/Compatible-Claude%20Code-orange)](https://claude.ai/code)
+
+---
+
+## Why This Pack?
+
+Claude Code is powerful — but **how you use it** is what determines your results. This pack encodes software engineering best practices into 8 auto-triggering Skills that fire at the right moment in your workflow:
+
+```
+🤔 Vague idea  →  🧠 brainstorming   →  Clear design doc
+                                       ↓
+                                 📋 writing-plans   →  Actionable task list
+                                       ↓
+                                 🧪 TDD  →  🔴 Test first, 🟢 Minimal impl, 🔵 Refactor
+                                       ↓
+                                 🔍 code-review  →  Quality / performance / maintainability
+                                       ↓
+                                 🛡️ security-review  →  OWASP Top 10 scan
+                                       ↓
+                                 🐛 Bug?  →  systematic-debugging  →  Root cause fix
+                                       ↓
+                                 ✅ verification  →  Confirm the change works
+                                       ↓
+                                 📦 finishing-a-development-branch  →  PR / merge
+```
+
+## Skills Included
+
+| # | Skill | Triggers When | In a Nutshell |
+|---|-------|---------------|---------------|
+| 1 | **brainstorming** | Before any feature/change | Think first, design then build |
+| 2 | **writing-plans** | After design is confirmed | Turn designs into executable steps |
+| 3 | **test-driven-development** | Before writing code | Write tests first, 80% coverage baseline |
+| 4 | **code-review** | After writing code | Review quality, security, duplication |
+| 5 | **security-review** | Before committing | Scan for secrets, injection, vulnerabilities |
+| 6 | **systematic-debugging** | When a bug appears | Structured troubleshooting, no guesswork |
+| 7 | **verification-before-completion** | After changes | Confirm the change actually works |
+| 8 | **finishing-a-development-branch** | Branch complete | Clean git workflow + PR |
+
+## Quick Start
+
+### One-Line Install
+
+**Windows (PowerShell):**
+```powershell
+irm https://raw.githubusercontent.com/XY523-iaou/dev-workflow-pack/main/install.ps1 | iex
+```
+
+**macOS / Linux:**
+```bash
+curl -fsSL https://raw.githubusercontent.com/XY523-iaou/dev-workflow-pack/main/install.sh | bash
+```
+
+### Manual Install
+
+```bash
+git clone https://github.com/XY523-iaou/dev-workflow-pack.git
+cp -r dev-workflow-pack/skills/* ~/.claude/skills/
+```
+
+### Verify Installation
+
+Just start coding in Claude Code — the right Skill triggers automatically at the right time. For example, type "Add a login feature" and the `brainstorming` skill kicks in before any code is written.
+
+## Design Principles
+
+- **Standalone** — Each Skill works independently; you don't need all 8
+- **Composable** — Using them together creates 1+1>2 synergy
+- **Zero Dependencies** — Just copy files to `~/.claude/skills/`
+- **Auto-Triggered** — Skills fire automatically based on `description` trigger rules
+
+## What People Are Using This For
+
+- Solo developers who want guardrails without a team
+- Small teams standardizing their Claude Code workflow
+- Open-source maintainers automating review & security checks
+- Anyone tired of "I forgot to write tests" or "I merged without reviewing"
+
+---
+
+# 🌐 中文说明
 
 ## 为什么需要这个套装？
 
-Claude Code 很强，但**怎么用好它**才是关键。这个套装把软件工程最佳实践编码为 8 个自动触发的 Skill，让你在 Claude Code 中自然遵循：
-
-```
-🤔 模糊想法  →  🧠 brainstorming  →  清晰设计文档
-                                    ↓
-                              📋 writing-plans  →  可执行任务清单
-                                    ↓
-                              🧪 TDD  →  🔴 先写测试, 🟢 最小实现, 🔵 重构
-                                    ↓
-                              🔍 code-review  →  质量/性能/可维护性
-                                    ↓
-                              🛡️ security-review  →  OWASP Top 10 扫描
-                                    ↓
-                              🐛 出 Bug?  →  systematic-debugging  →  根因修复
-                                    ↓
-                              ✅ verification  →  确认改动真的生效
-                                    ↓
-                              📦 finishing-a-development-branch  →  PR / 合并
-```
-
-## 包含的 Skill
+Claude Code 很强，但**怎么用好它**才是关键。这个套装把软件工程最佳实践编码为 8 个自动触发的 Skill：
 
 | # | Skill | 触发时机 | 一句话 |
 |---|-------|---------|--------|
@@ -37,38 +104,6 @@ Claude Code 很强，但**怎么用好它**才是关键。这个套装把软件�
 | 7 | **verification-before-completion** | 改完后 | 确认改动真的生效了 |
 | 8 | **finishing-a-development-branch** | 分支完成时 | 规范的 Git 流程 + PR |
 
-## 快速开始
+## License
 
-### 安装
-
-**Windows (PowerShell):**
-```powershell
-irm https://raw.githubusercontent.com/XY523-iaou/dev-workflow-pack/main/install.ps1 | iex
-```
-
-**macOS / Linux:**
-```bash
-curl -fsSL https://raw.githubusercontent.com/XY523-iaou/dev-workflow-pack/main/install.sh | bash
-```
-
-### 手动安装
-
-```bash
-git clone https://github.com/XY523-iaou/dev-workflow-pack.git
-cp -r dev-workflow-pack/skills/* ~/.claude/skills/
-```
-
-### 验证安装
-
-在 Claude Code 中输入任意开发需求，相应的 Skill 会自动触发。例如输入 "帮我加一个登录功能"，`brainstorming` skill 会自动介入。
-
-## 设计原则
-
-- **独立可用**：每个 Skill 可单独使用，不需要安装全部
-- **串联增值**：串联使用时产生 1+1>2 的效果
-- **零依赖**：只需复制文件到 `~/.claude/skills/`
-- **自动触发**：通过 `description` 中的触发规则自动介入
-
-## 许可证
-
-MIT License — 详见 [LICENSE](LICENSE)
+MIT — see [LICENSE](LICENSE)
