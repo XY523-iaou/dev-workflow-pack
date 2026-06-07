@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "任何新功能、改动、实现前必须使用——确保先想清楚再动手。将模糊想法转化为清晰的设计文档和规格说明。"
+description: "MANDATORY before any new feature, change, or implementation — think before you build. Turn vague ideas into clear design docs and specs. | 任何新功能/改动/实现前必须使用，想清楚再动手。"
 ---
 
 # 🧠 头脑风暴：从想法到设计

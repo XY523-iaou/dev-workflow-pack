@@ -1,6 +1,6 @@
 ---
 name: verification-before-completion
-description: "当准备声称工作完成、Bug 已修复、测试通过时使用，在提交或创建 PR 之前。要求运行验证命令并确认输出，证据先于声称。"
+description: "Use when claiming work is done, a bug is fixed, or tests pass — before committing or creating PR. Run verification commands and confirm output. Evidence over claims. | 准备声称完成/Bug修复/测试通过前使用，运行验证确认输出。"
 ---
 
 # ✅ 完成前验证

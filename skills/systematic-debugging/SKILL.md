@@ -1,6 +1,6 @@
 ---
 name: systematic-debugging
-description: "遇到任何 Bug、测试失败或异常行为时使用，在尝试修复之前。强制找到根因再动手，避免随机试错。"
+description: "Use when encountering any bug, test failure, or unexpected behavior, BEFORE attempting fixes. Find root cause first, no guesswork. | 遇到Bug/测试失败/异常行为时使用，强制找根因再动手。"
 ---
 
 # 🐛 系统化调试

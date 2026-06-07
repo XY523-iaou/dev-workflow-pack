@@ -1,6 +1,6 @@
 ---
 name: code-review
-description: "写完代码后立即使用，在提交之前。检查代码质量、安全性、性能和可维护性。发现 Bug 和反模式。"
+description: "Use immediately after writing code, before committing. Check quality, security, performance, and maintainability. Catch bugs and anti-patterns. | 写完代码后立即使用，检查质量/安全/性能/可维护性。"
 ---
 
 # 🔍 代码审查

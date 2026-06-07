@@ -1,6 +1,6 @@
 ---
 name: writing-plans
-description: "当你有设计规格或需求需要分解为多步骤任务时使用，在动代码之前。将设计文档转化为可执行的实施计划。"
+description: "Use when you have design specs or requirements that need breaking down into multi-step tasks, BEFORE touching code. Turn design docs into executable implementation plans. | 有设计规格/需求需分解为任务时使用，动代码之前。"
 ---
 
 # 📋 编写实施计划

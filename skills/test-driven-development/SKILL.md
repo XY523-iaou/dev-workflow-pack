@@ -1,6 +1,6 @@
 ---
 name: test-driven-development
-description: "实现任何功能或修复任何 Bug 时使用，在写实现代码之前。强制执行红-绿-重构循环，确保 80%+ 测试覆盖率。"
+description: "Use when implementing any feature or fixing any bug, BEFORE writing implementation code. Enforce red-green-refactor cycle, ensure 80%+ test coverage. | 实现功能/修Bug前使用，强制执行红-绿-重构循环。"
 ---
 
 # 🧪 测试驱动开发 (TDD)

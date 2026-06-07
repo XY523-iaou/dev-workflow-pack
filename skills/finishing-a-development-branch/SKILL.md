@@ -1,6 +1,6 @@
 ---
 name: finishing-a-development-branch
-description: "当实现完成、所有测试通过、需要决定如何处理工作时使用。引导完成开发分支的合并、PR 创建或清理。"
+description: "Use when implementation is complete, all tests pass, and you need to decide how to handle the work. Guide through merge, PR creation, or branch cleanup. | 实现完成/测试通过时使用，引导合并/PR创建/分支清理。"
 ---
 
 # 📦 完成开发分支

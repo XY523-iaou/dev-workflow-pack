@@ -1,6 +1,6 @@
 ---
 name: security-review
-description: "提交代码前使用，当涉及认证、用户输入、数据库、API 调用、加密或支付功能时。扫描安全漏洞，检测密钥泄露。"
+description: "Use before committing code that involves auth, user input, database, API calls, crypto, or payments. Scan for vulnerabilities, detect secret leaks. | 提交前使用，扫描安全漏洞和密钥泄露。"
 ---
 
 # 🛡️ 安全审查
